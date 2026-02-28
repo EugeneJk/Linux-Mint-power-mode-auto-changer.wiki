@@ -48,7 +48,7 @@ power-mode-auto-changer --version
 power-mode-auto-changer --status --lang=ru
 ```
 
-## Notes
+### Notes
 Only one action may be specified.
 
 If no action is specified, `--help` is used by default.
