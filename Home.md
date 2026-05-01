@@ -18,6 +18,7 @@ sudo apt install ./power-mode-auto-changer_<version>.deb
 After installation, a new settings menu entry "Power Mode Auto Changer" will appear.
 
 This entry launches the GUI configurator.
+
 Interactive text-mode configurator can be run directly from the terminal using:
 ```
 power-mode-auto-changer --configure
