@@ -21,14 +21,14 @@ This entry launches the GUI configurator.
 
 Interactive text-mode configurator can be run directly from the terminal using:
 ```
-power-mode-auto-changer --configure
+power-mode-auto-changer-cli --configure
 ```
 
 ## Usage
 
 Command-line syntax:
 ```
-power-mode-auto-changer [ACTION] [OPTIONS]
+power-mode-auto-changer-cli [ACTION] [OPTIONS]
 
 Actions:
 --status Show the current service and power mode status.
@@ -42,12 +42,12 @@ Options:
 --from-menu Enable exit confirmation when launched from the desktop menu.
 
 Examples:
-power-mode-auto-changer
-power-mode-auto-changer --status
-power-mode-auto-changer --configure
-power-mode-auto-changer --help
-power-mode-auto-changer --version
-power-mode-auto-changer --status --lang=ru
+power-mode-auto-changer-cli
+power-mode-auto-changer-cli --status
+power-mode-auto-changer-cli --configure
+power-mode-auto-changer-cli --help
+power-mode-auto-changer-cli --version
+power-mode-auto-changer-cli --status --lang=ru
 ```
 
 ### Notes
